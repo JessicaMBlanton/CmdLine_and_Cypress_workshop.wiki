@@ -6,7 +6,7 @@
 
 ### Tutorial materials
 Will be available by start of the workshop
-### Cypress submission
+#### Cypress submission
 Will be available by start of the workshop
    - Data files
-   - Code for initial data download
+   - Code record for initial data download
