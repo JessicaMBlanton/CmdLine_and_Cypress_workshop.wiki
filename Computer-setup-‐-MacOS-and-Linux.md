@@ -6,11 +6,10 @@ You will need "ssh" and "scp" commands for remote login to Cypress, and a Unix-b
     * MacOS - open the "Terminal" program in your applications
     * Linux - search for and open the "Terminal" program
 
-1. Check that your computer has the "ssh" and "scp" commands 
-    (Mac and Linux have ssh and scp commands pre-installed)
-    * Type `which ssh`  into the console, and hit enter.
-    * Type `which scp`  into the console, and hit enter.
-    * You should see something *like* `/usr/bin/ssh` & `/usr/bin/scp`
+1. Check that your computer has the "ssh" and "scp" commands. Mac and Linux have these pre-installed.
+    * Type `which ssh` into the console, and hit enter.
+    * Type `which scp` into the console, and hit enter.
+    * You should see the console output something *like* `/usr/bin/ssh` & `/usr/bin/scp`
 
 <img src="https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/blob/main/pics/Screenshot_whichssh.png"  width="500">
 
