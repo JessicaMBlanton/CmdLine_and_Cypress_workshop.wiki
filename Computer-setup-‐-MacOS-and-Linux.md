@@ -1,13 +1,13 @@
 **MacOS and Linux**
 
-You will need "ssh" and "scp" commands for remote login to Cypress, and a Unix-based CLI (terminal program).  Here's how to make get set up in advance on a *nix system:
+You will need "ssh" and "scp" commands for remote login to Cypress, and a Unix-based CLI (terminal program).  Here's how to get set up in advance:
 
-1. Locate your terminal program:
+1. Locate your terminal program- the command line interface:
     * MacOS - open the "Terminal" program in your applications
     * Linux - search for and open the "Terminal" program
 
-1. Check that your computer has the "ssh" and "scp" commands:
-    * Mac and Linux have ssh and scp commands pre-installed
+1. Check that your computer has the "ssh" and "scp" commands 
+    (Mac and Linux have ssh and scp commands pre-installed)
     * Type `which ssh`  into the console, and hit enter.
     * Type `which scp`  into the console, and hit enter.
     * You should see something *like* `/usr/bin/ssh` & `/usr/bin/scp`
