@@ -31,7 +31,7 @@ Download the [Git for Windows installer](https://gitforwindows.org/), which incl
     1. Click on "Next" four times; no changes to make to Information, location, components, and start menu screens.
     1. **From the dropdown menu, "Choosing the default editor used by Git", select "Use the Nano editor by default" (NOTE: you will need to scroll up to find it).**
     1. On the screen that says "Adjusting the name of the initial branch in new repositories", ensure that "Let Git decide" is selected. 
-    1. Ensure that "Git from the command line and also from 3rd-party software" is selected. (If you don't do this Git Bash will not work properly, and you will have to uninstall then re-run the installer.)
+    1. Ensure that "Git from the command line and also from 3rd-party software" is selected. 
     1. **Select "Use external OpenSSH".**
     1. Ensure that "Use the native Windows Secure Channel Library" is selected.
     1. **Ensure that "Checkout Windows-style, commit Unix-style line endings" is selected.**
