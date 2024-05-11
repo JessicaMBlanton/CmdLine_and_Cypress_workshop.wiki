@@ -1,4 +1,6 @@
-## Course outline
+### [[About This Workshop]]
 
-* [[Computer setup ‐ MacOS and Linux]]
-* [[Computer setup ‐ Windows 10 & 11]]
+### Setting up your computer
+
+* [MacOS and Linux instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-MacOS-and-Linux)
+* [Windows 10 & 11 instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-Windows-10-%26-11)
