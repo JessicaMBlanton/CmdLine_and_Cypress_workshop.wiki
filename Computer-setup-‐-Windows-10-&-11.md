@@ -49,7 +49,7 @@ Download the [Git for Windows installer](https://gitforwindows.org/), which incl
 add "Error msg: Unable to negotiate with xx.xx.xx.xx port 22: no matching host key type found. Their offer: ssh-rsa,ssh-dss" handling
 ***
 
-## Check that your assigned login credentials work
+#### Check that your assigned login credentials work
 You should have received a unique temporary user ID and password for this workshop.
 
 1. Login using the ssh command like this: `ssh [TemporaryUserID]@cypress.tulane.edu`, hit enter.
