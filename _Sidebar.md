@@ -1,9 +1,12 @@
 **[[About This Workshop]]**
 
-Setting up your computer
-* [MacOS and Linux instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-MacOS-and-Linux)
-* [Windows 10 & 11 instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-Windows-10-%26-11)
+### Setting up your computer
+- [MacOS and Linux instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-MacOS-and-Linux)
+- [Windows 10 & 11 instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-Windows-10-%26-11)
 
-Tutorial materials
-Cypress submission data files
-    * Code for initial data download
+### Tutorial materials
+Will be available by start of the workshop
+### Cypress submission
+Will be available by start of the workshop
+   - Data files
+   - Code for initial data download
