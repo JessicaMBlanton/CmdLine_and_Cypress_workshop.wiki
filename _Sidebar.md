@@ -1,4 +1,4 @@
-**[About This Workshop](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Home)**
+### **[About This Workshop](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Home)**
 
 ### Setting up your computer
 - [MacOS and Linux instructions](https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/wiki/Computer-setup-%E2%80%90-MacOS-and-Linux)
