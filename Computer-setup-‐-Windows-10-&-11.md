@@ -42,11 +42,6 @@ Download the [Git for Windows installer](https://gitforwindows.org/), which incl
     1. Click "Install".
     1. Click "Finish".
 
-
-
-
-
-add "Error msg: Unable to negotiate with xx.xx.xx.xx port 22: no matching host key type found. Their offer: ssh-rsa,ssh-dss" handling
 ***
 
 #### Check that your assigned login credentials work
@@ -64,4 +59,12 @@ You should have received a unique temporary user ID and password for this worksh
  <img src="https://github.com/JessicaMBlanton/CmdLine_and_Cypress_workshop/blob/main/pics/Screenshot_sshCypress.png"  width="500">
 
 6. Disconnect by typing `exit`, hit enter.
+
+*** 
+After all of this, you get something like:
+
+ `Error msg: Unable to negotiate with xx.xx.xx.xx port 22: no matching host key type found. Their offer: ssh-rsa,ssh-dss`
+
+We can resolve that before the workshop! Check out the Cypress wiki, email, and/or come by before the workshop, Tidewater 1204, as early as 9am day-of.  Some things are best done in person :)
+
 
